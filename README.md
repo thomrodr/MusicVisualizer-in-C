@@ -1,1 +1,1 @@
-# MusicVisualizer-in-C
+# Music Visualizer in C++
